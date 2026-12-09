@@ -1,0 +1,3 @@
+--color=fg:{{fg}},bg:-1,hl:{{delta}},fg+:{{fg}},bg+:{{line}},hl+:{{delta}},gutter:-1
+--color=query:{{fg}},prompt:{{constant}},pointer:{{warning}},marker:{{plus}},spinner:{{constant}}
+--color=info:{{comment}},header:{{comment}},border:{{float_border}},label:{{constant}},separator:{{line}},scrollbar:{{comment}}
