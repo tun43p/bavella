@@ -1,0 +1,22 @@
+# Bavella for delta. Generated from palette.toml by `cargo run`: edit the palette, not this file.
+# In ~/.gitconfig:  [include] path = <this file>   and   [delta] features = bavella
+[delta "bavella"]
+	dark = true
+	minus-style = syntax "#3b242a"
+	minus-emph-style = syntax "#6c3844"
+	plus-style = syntax "#293125"
+	plus-emph-style = syntax "#445538"
+	line-numbers-minus-style = "#d8647e"
+	line-numbers-plus-style = "#7fa563"
+	line-numbers-zero-style = "#606079"
+	line-numbers-left-style = "#606079"
+	line-numbers-right-style = "#606079"
+	file-style = "#6e94b2"
+	file-decoration-style = "#606079" ul
+	hunk-header-style = file line-number syntax
+	hunk-header-file-style = "#6e94b2"
+	hunk-header-line-number-style = "#606079"
+	hunk-header-decoration-style = "#606079" box
+	commit-style = "#f3be7c"
+	commit-decoration-style = "#606079" box
+	blame-palette = "#141415 #1c1c24 #252530"
