@@ -2,21 +2,21 @@
 # In ~/.gitconfig:  [include] path = <this file>   and   [delta] features = bavella
 [delta "bavella"]
 	dark = true
-	minus-style = syntax "#3b242a"
-	minus-emph-style = syntax "#6c3844"
+	minus-style = syntax "#3a2426"
+	minus-emph-style = syntax "#6b383b"
 	plus-style = syntax "#293125"
 	plus-emph-style = syntax "#445538"
-	line-numbers-minus-style = "#d8647e"
+	line-numbers-minus-style = "#d8696d"
 	line-numbers-plus-style = "#7fa563"
-	line-numbers-zero-style = "#606079"
-	line-numbers-left-style = "#606079"
-	line-numbers-right-style = "#606079"
+	line-numbers-zero-style = "#6e6e6e"
+	line-numbers-left-style = "#6e6e6e"
+	line-numbers-right-style = "#6e6e6e"
 	file-style = "#6e94b2"
-	file-decoration-style = "#606079" ul
+	file-decoration-style = "#6e6e6e" ul
 	hunk-header-style = file line-number syntax
 	hunk-header-file-style = "#6e94b2"
-	hunk-header-line-number-style = "#606079"
-	hunk-header-decoration-style = "#606079" box
+	hunk-header-line-number-style = "#6e6e6e"
+	hunk-header-decoration-style = "#6e6e6e" box
 	commit-style = "#f3be7c"
-	commit-decoration-style = "#606079" box
-	blame-palette = "#141415 #1c1c24 #252530"
+	commit-decoration-style = "#6e6e6e" box
+	blame-palette = "#101010 #171717 #202020"

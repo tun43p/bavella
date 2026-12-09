@@ -1,3 +1,3 @@
---color=fg:#cdcdcd,bg:-1,hl:#f3be7c,fg+:#cdcdcd,bg+:#252530,hl+:#f3be7c,gutter:-1
---color=query:#cdcdcd,prompt:#aeaed1,pointer:#f3be7c,marker:#7fa563,spinner:#aeaed1
---color=info:#606079,header:#606079,border:#878787,label:#aeaed1,separator:#252530,scrollbar:#606079
+--color=fg:#cdcdcd,bg:-1,hl:#f3be7c,fg+:#cdcdcd,bg+:#202020,hl+:#f3be7c,gutter:-1
+--color=query:#cdcdcd,prompt:#a9bcc8,pointer:#f3be7c,marker:#7fa563,spinner:#a9bcc8
+--color=info:#6e6e6e,header:#6e6e6e,border:#878787,label:#a9bcc8,separator:#202020,scrollbar:#6e6e6e
