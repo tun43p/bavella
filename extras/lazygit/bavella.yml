@@ -1,0 +1,32 @@
+# Bavella for lazygit. Generated from palette.toml by `cargo run`: edit the palette, not this file.
+# Load it after your own config: LG_CONFIG_FILE="<your config.yml>,<this file>"
+gui:
+  theme:
+    activeBorderColor:
+      - "#aeaed1"
+      - bold
+    inactiveBorderColor:
+      - "#606079"
+    searchingActiveBorderColor:
+      - "#f3be7c"
+      - bold
+    optionsTextColor:
+      - "#606079"
+    selectedLineBgColor:
+      - "#252530"
+    inactiveViewSelectedLineBgColor:
+      - "#1c1c24"
+    cherryPickedCommitFgColor:
+      - "#d8647e"
+    cherryPickedCommitBgColor:
+      - default
+    markedBaseCommitFgColor:
+      - "#f3be7c"
+    markedBaseCommitBgColor:
+      - default
+    unstagedChangesColor:
+      - "#d8647e"
+    defaultFgColor:
+      - "#cdcdcd"
+  authorColors:
+    "*": "#f3be7c"
