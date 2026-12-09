@@ -28,5 +28,6 @@ gui:
       - "#d8696d"
     defaultFgColor:
       - "#cdcdcd"
+    # lazygit reads it under gui.theme, and rewrites a config file that still has gui.authorColors
     authorColors:
       "*": "#f3be7c"

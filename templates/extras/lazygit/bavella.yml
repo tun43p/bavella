@@ -28,5 +28,6 @@ gui:
       - "{{error}}"
     defaultFgColor:
       - "{{fg}}"
-  authorColors:
-    "*": "{{warning}}"
+    # lazygit reads it under gui.theme, and rewrites a config file that still has gui.authorColors
+    authorColors:
+      "*": "{{warning}}"
