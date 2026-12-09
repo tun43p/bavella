@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Generated from palette.toml by `cargo run`: edit the palette, not this file -->
+<plist version="1.0">
+<dict>
+	<key>name</key>
+	<string>Bavella</string>
+	<key>type</key>
+	<string>Window Settings</string>
+	<key>ProfileCurrentVersion</key>
+	<real>2.09</real>
+	<key>BackgroundColor</key>
+	<data>{{bg|nscolor:0.8}}</data>
+	<key>TextColor</key>
+	<data>{{fg|nscolor}}</data>
+	<key>TextBoldColor</key>
+	<data>{{fg|nscolor}}</data>
+	<key>CursorColor</key>
+	<data>{{fg|nscolor}}</data>
+	<key>SelectionColor</key>
+	<data>{{visual|nscolor}}</data>
+	<key>ANSIBlackColor</key>
+	<data>{{ansi.black|nscolor}}</data>
+	<key>ANSIRedColor</key>
+	<data>{{ansi.red|nscolor}}</data>
+	<key>ANSIGreenColor</key>
+	<data>{{ansi.green|nscolor}}</data>
+	<key>ANSIYellowColor</key>
+	<data>{{ansi.yellow|nscolor}}</data>
+	<key>ANSIBlueColor</key>
+	<data>{{ansi.blue|nscolor}}</data>
+	<key>ANSIMagentaColor</key>
+	<data>{{ansi.magenta|nscolor}}</data>
+	<key>ANSICyanColor</key>
+	<data>{{ansi.cyan|nscolor}}</data>
+	<key>ANSIWhiteColor</key>
+	<data>{{ansi.white|nscolor}}</data>
+	<key>ANSIBrightBlackColor</key>
+	<data>{{ansi.bright_black|nscolor}}</data>
+	<key>ANSIBrightRedColor</key>
+	<data>{{ansi.bright_red|nscolor}}</data>
+	<key>ANSIBrightGreenColor</key>
+	<data>{{ansi.bright_green|nscolor}}</data>
+	<key>ANSIBrightYellowColor</key>
+	<data>{{ansi.bright_yellow|nscolor}}</data>
+	<key>ANSIBrightBlueColor</key>
+	<data>{{ansi.bright_blue|nscolor}}</data>
+	<key>ANSIBrightMagentaColor</key>
+	<data>{{ansi.bright_magenta|nscolor}}</data>
+	<key>ANSIBrightCyanColor</key>
+	<data>{{ansi.bright_cyan|nscolor}}</data>
+	<key>ANSIBrightWhiteColor</key>
+	<data>{{ansi.bright_white|nscolor}}</data>
+</dict>
+</plist>
